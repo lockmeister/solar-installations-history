@@ -1,0 +1,177 @@
+RegionType,RegionCode,Region,MarketSegment,ICPs,GenerationCapacityKilowattsAvg,GenerationCapacityKilowattsSum
+NZ,NZ,New Zealand,Res,89688,6.1,550694.4
+NZ,NZ,New Zealand,Bus,8906,90.4,804818.3
+NZ,NZ,New Zealand,All,98594,13.7,1355512.7
+ISLAND,NI,North Island,Res,60694,6.0,364234.0
+ISLAND,NI,North Island,Bus,6290,74.7,469633.5
+ISLAND,NI,North Island,All,66984,12.4,833867.4
+ISLAND,SI,South Island,Res,28994,6.4,186460.4
+ISLAND,SI,South Island,Bus,2616,128.1,335184.9
+ISLAND,SI,South Island,All,31610,16.5,521645.3
+REG_COUNCIL,1,Northland,Res,6085,5.7,34833.5
+REG_COUNCIL,1,Northland,Bus,752,164.2,123473.7
+REG_COUNCIL,1,Northland,All,6837,23.2,158307.2
+REG_COUNCIL,2,Auckland,Res,16809,5.6,94003.4
+REG_COUNCIL,2,Auckland,Bus,1695,41.2,69792.9
+REG_COUNCIL,2,Auckland,All,18504,8.9,163796.3
+REG_COUNCIL,3,Waikato,Res,9727,6.5,62903.0
+REG_COUNCIL,3,Waikato,Bus,1307,97.0,126834.3
+REG_COUNCIL,3,Waikato,All,11034,17.2,189737.3
+REG_COUNCIL,4,Bay of Plenty,Res,7726,6.2,47988.4
+REG_COUNCIL,4,Bay of Plenty,Bus,602,112.7,67861.9
+REG_COUNCIL,4,Bay of Plenty,All,8328,13.9,115850.3
+REG_COUNCIL,5,Gisborne,Res,608,4.7,2851.4
+REG_COUNCIL,5,Gisborne,Bus,70,90.4,6331.4
+REG_COUNCIL,5,Gisborne,All,678,13.5,9182.8
+REG_COUNCIL,6,Hawke's Bay,Res,4563,6.1,27632.7
+REG_COUNCIL,6,Hawke's Bay,Bus,592,25.3,14972.2
+REG_COUNCIL,6,Hawke's Bay,All,5155,8.3,42604.9
+REG_COUNCIL,7,Taranaki,Res,2766,6.8,18831.7
+REG_COUNCIL,7,Taranaki,Bus,398,51.3,20420.2
+REG_COUNCIL,7,Taranaki,All,3164,12.4,39251.9
+REG_COUNCIL,8,Manawatu-Wanganui,Res,4247,6.3,26613.9
+REG_COUNCIL,8,Manawatu-Wanganui,Bus,439,26.5,11651.3
+REG_COUNCIL,8,Manawatu-Wanganui,All,4686,8.2,38265.2
+REG_COUNCIL,9,Wellington,Res,8210,5.9,48792.2
+REG_COUNCIL,9,Wellington,Bus,434,34.9,15126.3
+REG_COUNCIL,9,Wellington,All,8644,7.4,63918.5
+REG_COUNCIL,16,Tasman,Res,2320,6.7,15659.9
+REG_COUNCIL,16,Tasman,Bus,225,36.2,8135.9
+REG_COUNCIL,16,Tasman,All,2545,9.4,23795.8
+REG_COUNCIL,17,Nelson,Res,1828,5.8,10520.7
+REG_COUNCIL,17,Nelson,Bus,141,71.4,10064.0
+REG_COUNCIL,17,Nelson,All,1969,10.5,20584.7
+REG_COUNCIL,18,Marlborough,Res,1732,5.6,9719.0
+REG_COUNCIL,18,Marlborough,Bus,164,205.4,33687.3
+REG_COUNCIL,18,Marlborough,All,1896,22.9,43406.3
+REG_COUNCIL,12,West Coast,Res,373,33.9,12630.2
+REG_COUNCIL,12,West Coast,Bus,42,18.7,787.5
+REG_COUNCIL,12,West Coast,All,415,32.3,13417.6
+REG_COUNCIL,13,Canterbury,Res,15605,6.0,93639.7
+REG_COUNCIL,13,Canterbury,Bus,1356,192.9,261630.8
+REG_COUNCIL,13,Canterbury,All,16961,20.9,355270.6
+REG_COUNCIL,14,Otago,Res,6067,6.2,37667.9
+REG_COUNCIL,14,Otago,Bus,541,24.8,13397.8
+REG_COUNCIL,14,Otago,All,6608,7.7,51065.6
+REG_COUNCIL,15,Southland,Res,1017,6.1,6252.3
+REG_COUNCIL,15,Southland,Bus,126,19.1,2408.3
+REG_COUNCIL,15,Southland,All,1143,7.6,8660.6
+NWK_REPORTING_REGION,1,Bay of Islands (Top Energy),Res,2530,5.6,14191.6
+NWK_REPORTING_REGION,1,Bay of Islands (Top Energy),Bus,338,215.6,72888.3
+NWK_REPORTING_REGION,1,Bay of Islands (Top Energy),All,2868,30.4,87079.9
+NWK_REPORTING_REGION,2,Whangārei and Kaipara (Northpower),Res,3528,5.8,20466.1
+NWK_REPORTING_REGION,2,Whangārei and Kaipara (Northpower),Bus,406,164.8,66903.4
+NWK_REPORTING_REGION,2,Whangārei and Kaipara (Northpower),All,3934,22.2,87369.6
+NWK_REPORTING_REGION,3,Waitemata (Vector),Res,7720,5.8,44676.9
+NWK_REPORTING_REGION,3,Waitemata (Vector),Bus,612,22.7,13893.7
+NWK_REPORTING_REGION,3,Waitemata (Vector),All,8332,7.0,58570.7
+NWK_REPORTING_REGION,4,Auckland (Vector),Res,7318,5.3,39137.7
+NWK_REPORTING_REGION,4,Auckland (Vector),Bus,934,55.3,51623.6
+NWK_REPORTING_REGION,4,Auckland (Vector),All,8252,11.0,90761.3
+NWK_REPORTING_REGION,5,Counties (Counties Power),Res,2437,5.8,14177.9
+NWK_REPORTING_REGION,5,Counties (Counties Power),Bus,219,33.0,7230.5
+NWK_REPORTING_REGION,5,Counties (Counties Power),All,2656,8.1,21408.4
+NWK_REPORTING_REGION,6,Thames Valley (Powerco),Res,2669,6.1,16216.4
+NWK_REPORTING_REGION,6,Thames Valley (Powerco),Bus,500,127.0,63522.6
+NWK_REPORTING_REGION,6,Thames Valley (Powerco),All,3169,25.2,79739.0
+NWK_REPORTING_REGION,7,Waikato (WEL Networks),Res,3824,6.6,25416.4
+NWK_REPORTING_REGION,7,Waikato (WEL Networks),Bus,376,125.2,47069.3
+NWK_REPORTING_REGION,7,Waikato (WEL Networks),All,4200,17.3,72485.7
+NWK_REPORTING_REGION,8,Waipa (Waipa Networks),Res,1719,7.1,12173.5
+NWK_REPORTING_REGION,8,Waipa (Waipa Networks),Bus,176,26.6,4674.5
+NWK_REPORTING_REGION,8,Waipa (Waipa Networks),All,1895,8.9,16848.0
+NWK_REPORTING_REGION,9,King Country (The Lines Company),Res,398,6.2,2460.0
+NWK_REPORTING_REGION,9,King Country (The Lines Company),Bus,131,23.7,3101.1
+NWK_REPORTING_REGION,9,King Country (The Lines Company),All,529,10.5,5561.1
+NWK_REPORTING_REGION,10,Tauranga (Powerco),Res,5508,6.4,35085.4
+NWK_REPORTING_REGION,10,Tauranga (Powerco),Bus,345,29.3,10094.7
+NWK_REPORTING_REGION,10,Tauranga (Powerco),All,5853,7.7,45180.0
+NWK_REPORTING_REGION,11,Rotorua (Unison Networks),Res,1111,5.9,6534.7
+NWK_REPORTING_REGION,11,Rotorua (Unison Networks),Bus,115,27.1,3118.3
+NWK_REPORTING_REGION,11,Rotorua (Unison Networks),All,1226,7.9,9653.0
+NWK_REPORTING_REGION,12,Eastern Bay of Plenty (Horizon Energy),Res,937,5.7,5339.1
+NWK_REPORTING_REGION,12,Eastern Bay of Plenty (Horizon Energy),Bus,143,384.9,55046.9
+NWK_REPORTING_REGION,12,Eastern Bay of Plenty (Horizon Energy),All,1080,55.9,60386.0
+NWK_REPORTING_REGION,13,Taupō (Unison Networks),Res,662,6.1,4008.3
+NWK_REPORTING_REGION,13,Taupō (Unison Networks),Bus,67,14.4,962.6
+NWK_REPORTING_REGION,13,Taupō (Unison Networks),All,729,6.8,4970.9
+NWK_REPORTING_REGION,14,Tairāwhiti and Wairoa (Firstlight Network),Res,705,4.6,3273.8
+NWK_REPORTING_REGION,14,Tairāwhiti and Wairoa (Firstlight Network),Bus,95,84.7,8048.9
+NWK_REPORTING_REGION,14,Tairāwhiti and Wairoa (Firstlight Network),All,800,14.2,11322.7
+NWK_REPORTING_REGION,15,Hawke's Bay (Unison Networks),Res,3949,6.0,23674.2
+NWK_REPORTING_REGION,15,Hawke's Bay (Unison Networks),Bus,483,23.9,11528.7
+NWK_REPORTING_REGION,15,Hawke's Bay (Unison Networks),All,4432,7.9,35202.9
+NWK_REPORTING_REGION,16,Central Hawke's Bay (Centralines),Res,509,6.8,3479.5
+NWK_REPORTING_REGION,16,Central Hawke's Bay (Centralines),Bus,86,20.8,1790.8
+NWK_REPORTING_REGION,16,Central Hawke's Bay (Centralines),All,595,8.9,5270.2
+NWK_REPORTING_REGION,17,Southern Hawke's Bay (Scanpower),Res,101,5.3,532.6
+NWK_REPORTING_REGION,17,Southern Hawke's Bay (Scanpower),Bus,26,46.1,1197.9
+NWK_REPORTING_REGION,17,Southern Hawke's Bay (Scanpower),All,127,13.6,1730.5
+NWK_REPORTING_REGION,18,Wairarapa (Powerco),Res,1738,6.6,11451.2
+NWK_REPORTING_REGION,18,Wairarapa (Powerco),Bus,152,49.4,7510.6
+NWK_REPORTING_REGION,18,Wairarapa (Powerco),All,1890,10.0,18961.7
+NWK_REPORTING_REGION,19,Taranaki (Powerco),Res,2735,6.8,18662.6
+NWK_REPORTING_REGION,19,Taranaki (Powerco),Bus,391,51.8,20241.2
+NWK_REPORTING_REGION,19,Taranaki (Powerco),All,3126,12.4,38903.8
+NWK_REPORTING_REGION,20,Whanganui (Powerco),Res,1181,6.3,7457.7
+NWK_REPORTING_REGION,20,Whanganui (Powerco),Bus,119,18.0,2139.7
+NWK_REPORTING_REGION,20,Whanganui (Powerco),All,1300,7.4,9597.3
+NWK_REPORTING_REGION,21,Manawatū (Powerco),Res,2138,6.5,13906.1
+NWK_REPORTING_REGION,21,Manawatū (Powerco),Bus,231,29.7,6854.4
+NWK_REPORTING_REGION,21,Manawatū (Powerco),All,2369,8.8,20760.5
+NWK_REPORTING_REGION,22,Kāpiti and Horowhenua (Electra),Res,2522,6.0,15173.7
+NWK_REPORTING_REGION,22,Kāpiti and Horowhenua (Electra),Bus,126,20.5,2581.2
+NWK_REPORTING_REGION,22,Kāpiti and Horowhenua (Electra),All,2648,6.7,17754.8
+NWK_REPORTING_REGION,23,Wellington (Wellington Electricity),Res,4687,5.6,26345.6
+NWK_REPORTING_REGION,23,Wellington (Wellington Electricity),Bus,202,29.5,5957.3
+NWK_REPORTING_REGION,23,Wellington (Wellington Electricity),All,4889,6.6,32303.0
+NWK_REPORTING_REGION,24,Nelson (Nelson Electricity),Bus,3 or less,10.0,
+NWK_REPORTING_REGION,24,Nelson (Nelson Electricity),All,3 or less,10.0,
+NWK_REPORTING_REGION,25,Tasman (Network Tasman),Res,4151,6.3,26225.6
+NWK_REPORTING_REGION,25,Tasman (Network Tasman),Bus,369,49.9,18418.0
+NWK_REPORTING_REGION,25,Tasman (Network Tasman),All,4520,9.9,44643.6
+NWK_REPORTING_REGION,26,Marlborough (Marlborough Lines),Res,1732,5.6,9718.4
+NWK_REPORTING_REGION,26,Marlborough (Marlborough Lines),Bus,165,204.2,33694.3
+NWK_REPORTING_REGION,26,Marlborough (Marlborough Lines),All,1897,22.9,43412.7
+NWK_REPORTING_REGION,27,Buller (Buller Electricity),Res,73,6.1,447.4
+NWK_REPORTING_REGION,27,Buller (Buller Electricity),Bus,14,20.2,283.0
+NWK_REPORTING_REGION,27,Buller (Buller Electricity),All,87,8.4,730.4
+NWK_REPORTING_REGION,28,West Coast (Westpower),Res,302,40.4,12188.7
+NWK_REPORTING_REGION,28,West Coast (Westpower),Bus,29,15.4,446.5
+NWK_REPORTING_REGION,28,West Coast (Westpower),All,331,38.2,12635.1
+NWK_REPORTING_REGION,29,North Canterbury (MainPower NZ),Res,3436,6.0,20573.5
+NWK_REPORTING_REGION,29,North Canterbury (MainPower NZ),Bus,252,84.4,21259.9
+NWK_REPORTING_REGION,29,North Canterbury (MainPower NZ),All,3688,11.3,41833.4
+NWK_REPORTING_REGION,30,Central Canterbury (Orion New Zealand),Res,10083,6.0,60590.2
+NWK_REPORTING_REGION,30,Central Canterbury (Orion New Zealand),Bus,694,247.2,171546.6
+NWK_REPORTING_REGION,30,Central Canterbury (Orion New Zealand),All,10777,21.5,232136.8
+NWK_REPORTING_REGION,31,Ashburton (Electricity Ashburton),Res,789,6.5,5126.4
+NWK_REPORTING_REGION,31,Ashburton (Electricity Ashburton),Bus,245,282.8,69295.1
+NWK_REPORTING_REGION,31,Ashburton (Electricity Ashburton),All,1034,72.0,74421.5
+NWK_REPORTING_REGION,32,South Canterbury (Alpine Energy),Res,1223,5.7,6959.0
+NWK_REPORTING_REGION,32,South Canterbury (Alpine Energy),Bus,151,19.2,2906.5
+NWK_REPORTING_REGION,32,South Canterbury (Alpine Energy),All,1374,7.2,9865.4
+NWK_REPORTING_REGION,33,Waitaki (Network Waitaki),Res,403,6.9,2770.8
+NWK_REPORTING_REGION,33,Waitaki (Network Waitaki),Bus,80,46.8,3746.8
+NWK_REPORTING_REGION,33,Waitaki (Network Waitaki),All,483,13.5,6517.6
+NWK_REPORTING_REGION,40,Frankton (Lakelands),Res,285,6.7,1913.3
+NWK_REPORTING_REGION,40,Frankton (Lakelands),Bus,20,43.6,871.5
+NWK_REPORTING_REGION,40,Frankton (Lakelands),All,305,9.1,2784.8
+NWK_REPORTING_REGION,34,Queenstown (Aurora Energy),Res,983,6.8,6637.7
+NWK_REPORTING_REGION,34,Queenstown (Aurora Energy),Bus,72,15.4,1106.4
+NWK_REPORTING_REGION,34,Queenstown (Aurora Energy),All,1055,7.3,7744.1
+NWK_REPORTING_REGION,35,Central Otago (Aurora Energy),Res,2820,6.3,17676.8
+NWK_REPORTING_REGION,35,Central Otago (Aurora Energy),Bus,235,27.1,6357.7
+NWK_REPORTING_REGION,35,Central Otago (Aurora Energy),All,3055,7.9,24034.5
+NWK_REPORTING_REGION,36,Otago (OtagoNet),Res,495,5.6,2788.5
+NWK_REPORTING_REGION,36,Otago (OtagoNet),Bus,82,23.4,1919.0
+NWK_REPORTING_REGION,36,Otago (OtagoNet),All,577,8.2,4707.5
+NWK_REPORTING_REGION,37,Dunedin (Aurora Energy),Res,1162,5.5,6343.6
+NWK_REPORTING_REGION,37,Dunedin (Aurora Energy),Bus,79,12.9,1023.0
+NWK_REPORTING_REGION,37,Dunedin (Aurora Energy),All,1241,5.9,7366.6
+NWK_REPORTING_REGION,38,Southland (The Power Company),Res,852,6.4,5467.5
+NWK_REPORTING_REGION,38,Southland (The Power Company),Bus,102,16.5,1687.0
+NWK_REPORTING_REGION,38,Southland (The Power Company),All,954,7.5,7154.5
+NWK_REPORTING_REGION,39,Invercargill (Electricity Invercargill),Res,205,5.0,1033.3
+NWK_REPORTING_REGION,39,Invercargill (Electricity Invercargill),Bus,26,23.6,613.6
+NWK_REPORTING_REGION,39,Invercargill (Electricity Invercargill),All,231,7.1,1646.9
